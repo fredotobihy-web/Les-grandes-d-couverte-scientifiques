@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandes Découvertes Scientifiques | Exposé</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="radio" name="tabs" id="tab1" class="tabs-input" checked>
+    <input type="radio" name="tabs" id="tab2" class="tabs-input">
+    <input type="radio" name="tabs" id="tab3" class="tabs-input">
+    <input type="radio" name="tabs" id="tab4" class="tabs-input">
+    <input type="radio" name="tabs" id="tab5" class="tabs-input">
+
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">🔬 <span>LES GRANDES DÉCOUVERTES</span> SCIENTIFIQUES</div>
+            <div class="tabs-nav">
+                <label for="tab1"> ACCUEIL</label>
+                <label for="tab2"> DÉCOUVERTES</label>
+                <label for="tab3"> SAVANTS</label>
+                <label for="tab4"> CHRONOLOGIE</label>
+                <label for="tab5"> FUTUR & ENJEUX</label>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <div class="container">
+            <!-- ========== PAGE 1 : ACCUEIL ========== -->
+            <div id="content1" class="tab-content">
+                <div class="hero">
+                    <h1>Les grandes découvertes scientifiques</h1>
+                    <p style="font-size:1.2rem;">De l’héliocentrisme à l’édition génétique : un voyage au cœur des révolutions scientifiques</p>
+                </div>
+
+                <h2>♠ Découvertes majeures à la une ♠</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-img">🌞</div>
+                        <div class="card-content">
+                            <h3>Héliocentrisme (1543)</h3>
+                            <p>Copernic place le Soleil au centre, contre des siècles de croyances. Galilée et Kepler confirmeront.</p>
+                            <a href="#" class="btn" onclick="document.getElementById('tab2').checked=true; return false;">Explorer →</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">🦎</div>
+                        <div class="card-content">
+                            <h3>Théorie de l'évolution (1859)</h3>
+                            <p>Darwin révolutionne la biologie avec la sélection naturelle et l'origine des espèces.</p>
+                            <a href="#" class="btn" onclick="document.getElementById('tab2').checked=true; return false;">Explorer →</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">⚛️</div>
+                        <div class="card-content">
+                            <h3>Relativité générale (1915)</h3>
+                            <p>Einstein : l’espace-temps se courbe, la gravité n’est plus une force mais une géométrie.</p>
+                            <a href="#" class="btn" onclick="document.getElementById('tab2').checked=true; return false;">Explorer →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== PAGE 2 : DÉCOUVERTES ========== -->
+            <div id="content2" class="tab-content">
+                <h1>🌟 Les découvertes qui ont changé le monde</h1>
+                <div class="two-columns">
+                    <div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">🔭 1543 – Héliocentrisme</div>
+                            <h3>Nicolas Copernic</h3>
+                            <p>Révolution copernicienne : la Terre n’est plus le centre de l’Univers. Kepler et Galilée confirmeront.</p>
+                        </div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">⚡ 1687 – Gravitation universelle</div>
+                            <h3>Isaac Newton</h3>
+                            <p>Les lois du mouvement et la loi de la gravitation, clés de voûte de la physique classique.</p>
+                        </div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">🧫 1859 – Théorie de l'évolution</div>
+                            <h3>Charles Darwin</h3>
+                            <p>La sélection naturelle explique l’adaptation des espèces. Une rupture épistémologique majeure.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">⚛️ 1905-1915 – Relativité</div>
+                            <h3>Albert Einstein</h3>
+                            <p>E=mc², dilatation du temps, trous noirs : une nouvelle physique pour l’infiniment grand.</p>
+                        </div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">💊 1928 – Pénicilline</div>
+                            <h3>Alexander Fleming</h3>
+                            <p>Premier antibiotique, sauve des millions de vies et révolutionne la médecine.</p>
+                        </div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">🧬 1953 – Structure de l'ADN</div>
+                            <h3>Watson, Crick & Franklin</h3>
+                            <p>La double hélice ouvre l’ère de la biologie moléculaire et du génie génétique.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="discovery-card" style="background:#e7ddce;">
+                    <p><strong>📚 Autres avancées essentielles :</strong> Théorie cellulaire (1839), électromagnétisme (Maxwell), mécanique quantique (Planck, Bohr), Big Bang (Lemaître 1927).</p>
+                </div>
+            </div>
+
+            <!-- ========== PAGE 3 : SCIENTIFIQUES ILLUSTRES ========== -->
+            <div id="content3" class="tab-content">
+                <h1>👩‍🔬 Les génies qui ont illuminé la science</h1>
+                <div class="two-columns">
+                    <div>
+                        <div class="scientist-card">
+                            <div class="avatar">🌞</div>
+                            <div><h3>Nicolas Copernic (1473-1543)</h3><p>Astronome polonais, père de l’héliocentrisme. Son œuvre a bouleversé l’astronomie.</p><div class="quote">« En plein milieu de toutes choses demeure le Soleil. »</div></div>
+                        </div>
+                        <div class="scientist-card">
+                            <div class="avatar">🍎</div>
+                            <div><h3>Isaac Newton (1643-1727)</h3><p>Lois du mouvement, gravitation universelle, calcul infinitésimal.</p><div class="quote">« Si j’ai vu plus loin, c’est en montant sur les épaules de géants. »</div></div>
+                        </div>
+                        <div class="scientist-card">
+                            <div class="avatar">🦜</div>
+                            <div><h3>Charles Darwin (1809-1882)</h3><p>Théorie de l'évolution par sélection naturelle.</p><div class="quote">« Ce n’est pas l’espèce la plus forte qui survit, mais la plus adaptable. »</div></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="scientist-card">
+                            <div class="avatar">⚡</div>
+                            <div><h3>Albert Einstein (1879-1955)</h3><p>Relativité restreinte et générale, prix Nobel 1921.</p><div class="quote">« L’imagination est plus importante que le savoir. »</div></div>
+                        </div>
+                        <div class="scientist-card">
+                            <div class="avatar">🔬</div>
+                            <div><h3>Marie Curie (1867-1934)</h3><p>Deux prix Nobel (physique, chimie), découverte du radium et du polonium.</p><div class="quote">« Rien dans la vie n’est à craindre, tout est à comprendre. »</div></div>
+                        </div>
+                        <div class="scientist-card">
+                            <div class="avatar">🧬</div>
+                            <div><h3>Rosalind Franklin (1920-1958)</h3><p>Ses clichés de diffraction X ont permis la découverte de la structure de l’ADN.</p></div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <p style="text-align:center"><strong>Et aussi :</strong> Galilée, Pasteur, Maxwell, Turing, Hawking, Goodall... L’aventure scientifique continue !</p>
+            </div>
+
+            <!-- ========== PAGE 4 : CHRONOLOGIE ========== -->
+            <div id="content4" class="tab-content">
+                <h1>📅 Frise chronologique : l’histoire des sciences</h1>
+                <div class="two-columns">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">-300 av. J.-C.</div>
+                            <div class="timeline-content"><strong>Euclide</strong> – Éléments de géométrie, fondements des mathématiques.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1543</div>
+                            <div class="timeline-content"><strong>Copernic</strong> – Héliocentrisme : le Soleil au centre du système.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1687</div>
+                            <div class="timeline-content"><strong>Newton</strong> – Principes mathématiques, gravitation universelle.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1859</div>
+                            <div class="timeline-content"><strong>Darwin</strong> – L’Origine des espèces, théorie de l’évolution.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1905</div>
+                            <div class="timeline-content"><strong>Einstein</strong> – Relativité restreinte (E=mc²).</div>
+                        </div>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">1928</div>
+                            <div class="timeline-content"><strong>Fleming</strong> – Découverte de la pénicilline.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1953</div>
+                            <div class="timeline-content"><strong>Watson, Crick, Franklin</strong> – Structure de l’ADN en double hélice.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1969</div>
+                            <div class="timeline-content"><strong>Apollo 11</strong> – Premier homme sur la Lune.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2012</div>
+                            <div class="timeline-content"><strong>CERN</strong> – Découverte du boson de Higgs.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2020s</div>
+                            <div class="timeline-content"><strong>Vaccins à ARNm</strong> – Révolution médicale contre le Covid-19.</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="background:#e7ddce; border-radius: 24px; padding: 1.4rem; margin-top: 1rem; text-align:center;">
+                    🔍 La science avance par strates : chaque découverte prépare la suivante.
+                </div>
+            </div>
+
+            <!-- ========== PAGE 5 : FUTUR & IMPACTS ========== -->
+            <div id="content5" class="tab-content">
+                <h1>🚀 La science de demain : horizons infinis</h1>
+                <div class="two-columns">
+                    <div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">🧬 CRISPR & édition génétique</div>
+                            <h3>Réparer l’ADN</h3>
+                            <p>Permet de corriger des maladies génétiques. Potentiel immense mais questions éthiques fortes.</p>
+                        </div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">⚛️ Ordinateurs quantiques</div>
+                            <h3>Calculs exponentiels</h3>
+                            <p>Révolution en cryptographie, chimie, intelligence artificielle. Une nouvelle ère informatique.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">🌍 Fusion nucléaire</div>
+                            <h3>Énergie propre et illimitée</h3>
+                            <p>Projet ITER : reproduire l’énergie du Soleil. Une solution face au changement climatique.</p>
+                        </div>
+                        <div class="discovery-card">
+                            <div class="discovery-year">🪐 Exploration spatiale</div>
+                            <h3>Mars, exoplanètes et James Webb</h3>
+                            <p>Le télescope Webb observe l’aube de l’Univers. Prochaines missions habitées vers Mars.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero" style="background: #cfd9cf; margin-top: 1rem;">
+                    <h3 style="color:#1e3a3a;">💡 Défis éthiques et sociétaux</h3>
+                    <p>L’intelligence artificielle, les modifications génétiques, le climat : la science doit s’accompagner d’une réflexion humaine. L’avenir appartient à une science responsable et accessible à tous.</p>
+                    <p style="margin-top: 0.8rem;"><strong>« La meilleure façon de prédire l’avenir, c’est de l’inventer. » – Alan Kay</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>☺ 2026 - Les grandes découvertes scientifiques | </p>
+        </div>
+    </footer>
+</body>
+</html>
